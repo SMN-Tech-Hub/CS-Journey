@@ -5,6 +5,64 @@
 @tailwind utilities;
 
 :root { color-scheme: light; }
+:root.dark { color-scheme: dark; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #faf9f6; color: #0f172a; }
 ::selection { background: #047857; color: white; }
+
+.dark body { background: #0c0f16; color: #e2e8f0; }
+.dark .bg-paper,
+.dark [class~="bg-paper/95"] { background-color: #111827; }
+.dark .bg-white { background-color: #1e293b; }
+.dark .bg-slate-50 { background-color: #172033; }
+.dark [class~="bg-slate-50/70"] { background-color: rgb(23 32 51 / 0.7); }
+.dark .bg-slate-100 { background-color: #273449; }
+.dark .bg-slate-200 { background-color: #334155; }
+.dark .bg-emerald-50 { background-color: #12352f; }
+.dark .bg-indigo-50 { background-color: #262b4a; }
+.dark .bg-sky-50 { background-color: #153247; }
+.dark .bg-amber-50 { background-color: #3a2f1d; }
+.dark .bg-rose-50 { background-color: #3b2430; }
+.dark .text-slate-900,
+.dark .text-slate-800 { color: #f1f5f9; }
+.dark .text-slate-700,
+.dark .text-slate-600 { color: #cbd5e1; }
+.dark .text-slate-500,
+.dark .text-slate-400 { color: #94a3b8; }
+.dark .text-emerald-800 { color: #a7f3d0; }
+.dark .text-emerald-700,
+.dark .text-emerald-600 { color: #6ee7b7; }
+.dark .text-indigo-800,
+.dark .text-indigo-600 { color: #a5b4fc; }
+.dark .text-sky-800 { color: #7dd3fc; }
+.dark .text-amber-800 { color: #fcd34d; }
+.dark .text-rose-800 { color: #fda4af; }
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark [class~="border-slate-200/90"] { border-color: #334155; }
+.dark [class~="hover:bg-slate-100"]:hover { background-color: #273449; }
+.dark input,
+.dark select,
+.dark textarea { background-color: #0f172a; color: #e2e8f0; }
+.dark input::placeholder,
+.dark textarea::placeholder { color: #94a3b8; }
+.dark .from-white { --tw-gradient-from: #1e293b var(--tw-gradient-from-position); }
+.dark .to-paper { --tw-gradient-to: #111827 var(--tw-gradient-to-position); }
+.dark .prose {
+  --tw-prose-body: #cbd5e1;
+  --tw-prose-headings: #f1f5f9;
+  --tw-prose-lead: #cbd5e1;
+  --tw-prose-links: #6ee7b7;
+  --tw-prose-bold: #f1f5f9;
+  --tw-prose-counters: #94a3b8;
+  --tw-prose-bullets: #64748b;
+  --tw-prose-hr: #334155;
+  --tw-prose-quotes: #e2e8f0;
+  --tw-prose-quote-borders: #334155;
+  --tw-prose-captions: #94a3b8;
+  --tw-prose-code: #f1f5f9;
+  --tw-prose-pre-code: #e2e8f0;
+  --tw-prose-pre-bg: #0c0f16;
+  --tw-prose-th-borders: #334155;
+  --tw-prose-td-borders: #334155;
+}

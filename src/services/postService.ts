@@ -5,6 +5,7 @@ export interface PostFilter {
   category?: string;
   tag?: string;
   query?: string;
+  image?: string;
 }
 
 export function getAllPosts(): BlogPost[] {
