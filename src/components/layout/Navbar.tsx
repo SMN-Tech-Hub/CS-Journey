@@ -20,8 +20,8 @@ export function Navbar() {
         <Link href="/" className="flex items-center gap-3">
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white"><Terminal className="h-4 w-4" /></span>
           <div>
-            <div className="font-mono text-sm font-bold"><span>rafael.dev</span><span className="text-emerald-600"> //</span> BSCS Log</div>
-            <p className="hidden text-[11px] text-slate-500 sm:block">1st Year to 486-Hr OJT • Philippines</p>
+            <div className="font-mono text-sm font-bold"><span>CS</span><span className="text-emerald-600">-</span>Journey</div>
+            <p className="hidden text-[11px] text-slate-500 sm:block">1st Year to 500-Hr OJT • Philippines</p>
           </div>
         </Link>
         <nav className="hidden items-center gap-1 md:flex">

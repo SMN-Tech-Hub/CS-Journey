@@ -10,7 +10,8 @@ export type ContentBlock =
   | { type: "heading"; id: string; text: string }
   | { type: "paragraph"; text: string }
   | { type: "code"; language: string; code: string }
-  | { type: "callout"; title: string; text: string };
+  | { type: "callout"; title: string; text: string }
+  | { type: "image"; src: string; alt: string; caption?: string };
 
 export interface BlogPost {
   id: string;
@@ -22,6 +23,7 @@ export interface BlogPost {
   title: string;
   subtitle: string;
   tags: string[];
+  images?: string[];
   featured: boolean;
   content: ContentBlock[];
 }

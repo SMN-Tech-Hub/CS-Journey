@@ -4,9 +4,9 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: { default: "Rafael.dev // BSCS Log", template: "%s | Rafael.dev" },
-  description: "Eight chronicles from BS Computer Science through a 486-hour OJT.",
-  openGraph: { type: "website", title: "Rafael.dev // BSCS Log", description: "From freshman C pointers to production software." }
+  title: { default: "CS-Journey", template: "%s | CS-Journey" },
+  description: "Eight chronicles from BS Computer Science through a 500-hour OJT.",
+   openGraph: { type: "website", title: "CS-Journey", description: "From freshman C pointers to production software." }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

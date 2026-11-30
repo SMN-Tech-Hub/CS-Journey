@@ -5,15 +5,15 @@ export const CATEGORIES = [
   "3rd Year",
   "4th Year",
   "OJT",
-  "Final Reflection"
+  "Final Reflection",
 ] as const;
 
 export const PROFILE = {
-  name: "Rafael Mendoza",
-  initials: "RM",
-  role: "Junior Software Engineer",
-  location: "Cavite / Metro Manila, Philippines",
-  email: "rafael.mendoza.bscs@example.com",
-  github: "https://github.com",
-  linkedin: "https://linkedin.com"
+  name: "Shaina Mae Nicolas",
+  initials: "SM",
+  avatar: "/images/IMG_20260809_164433.jpg",
+  role: "Computer Science Student",
+  location: "Cavite, Philippines",
+  email: "shainamaesantosnicolas@gmail.com",
+  github: "https://github.com/shainamaesantosnicolas-tech",
 } as const;

@@ -6,12 +6,12 @@ export const posts: BlogPost[] = [
     category: '1st Year',
     orderLabel: '01 / 08',
     semester: '1st Year • 1st & 2nd Sem',
-    date: 'May 18, 2023',
+    date: ' September 2023 - August 2024',
     readTime: '6 min read',
-    title: 'Hello, World & Segmentation Faults: Surviving Freshman CS',
+    title: 'Hello, World & First steps: Surviving My Freshman Year in CS',
     subtitle:
-      'From staring at a blinking terminal cursor in C/C++ to proving truth tables in Discrete Math€”how my first year in BS Computer Science broke and rebuilt the way I think.',
-    tags: ['1st-year', 'c-cpp', 'discrete-math', 'foundations'],
+      'Gerealizing past syntax errors, understanding the basics, and realizing what computer science really is.',
+    tags: ['1st-year', 'cs-basics', 'html', 'css'],
     featured: false,
     content: [
       {
@@ -21,47 +21,71 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Entering my first year of BS Computer Science in the Philippines felt like stepping onto an unfamiliar planet. Our core freshman load centered on Introduction to Computing, Computer Programming 1 & 2 (taught primarily in C and C++), and Discrete Mathematics. While general education subjects kept our schedules packed, it was those foundational CS courses that demanded late nights in the computer lab.'
+        text: 'My first year as a BS Computer Science student in the Philippines was a major adjustment that completely changed how I approach problems. Stepping into college felt like learning a whole new language, especially as I balanced a packed schedule with demanding laboratory deadlines. In the beginning, getting used to the fast pace of technical lessons and debugging stubborn errors required a lot of patience and trial and error.'
       },
       {
         type: 'paragraph',
-        text: 'Introduction to Computing demystified binary arithmetic, hexadecimal conversions, CPU architecture, and how high-level instructions translate down to machine opcodes. Simultaneously, Computer Programming 1 and 2 moved rapidly from basic control structures and arrays into functions, file handling, structs, and raw pointers. Discrete Mathematics tied everything together with propositional logic, set theory, combinatorics, and mathematical induction.'
+        text: 'Over two semesters, however, those late nights in the computer lab slowly turned into small victories. I went from knowing very little about how computers actually operate to understanding the logic behind software and building functional programs from scratch. Looking back, my freshman year was both challenging and rewarding, giving me a solid foundation for the rest of my degree.'
       },
       {
         type: 'heading',
         id: 'flagship-project',
-        text: 'Freshman Project: CLI Student Grade & Payroll System in C'
+        text: 'Freshman Project: Medical Eye Chart in HTML & CSS'
       },
       {
         type: 'paragraph',
-        text: 'For our final Computer Programming 2 lab requirement, we were prohibited from using external GUI libraries or databases. I built a menu-driven Command-Line Interface (CLI) Student Grade & Part-Time Student Assistant Payroll System written purely in standard C, persisting records into structured binary and CSV text files.'
+        text: 'For our final Project, I built a simple, clean digital medical eye chart using just pure HTML and CSS, focusing on typography, alignment, and scaling text sizes accurately.'
       },
       {
         type: 'code',
-        language: 'c',
-        code: `#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-
-typedef struct {
-    char studentId[16];
-    char fullName[64];
-    float midterms;
-    float finals;
-    int hoursWorked;
-} StudentRecord;
-
-float computeGeneralWeightedAverage(const StudentRecord *rec) {
-    // Pointer dereferencing to avoid copying the entire struct on the stack
-    return (rec->midterms * 0.40f) + (rec->finals * 0.60f);
+        language: 'HTML',
+        code: `<!DOCTYPE html>
+<html>
+<head>
+<title>Medical Eye</title>
+<style>
+Body {
+  Text-align: center;
+  Font-family: "Courier New";
+  Font-weight: bold;
 }
-
-int main(void) {
-    StudentRecord s1 = {"2022-01482", "J. Dela Cruz", 1.75f, 1.50f, 32};
-    printf("Student: %s (%s)\\n", s1.fullName, s1.studentId);
-    printf("Computed GWA: %.2f\\n", computeGeneralWeightedAverage(&s1));
-    return 0;
-}`
+H1 { margin: 1em 0em -2.5em 0em; }
+P {
+  Font-size: 20px;
+  Line-height: 0;
+}
+Div {
+  Width: 500px;
+  Height: 25px;
+}
+.green { background-color: green; }
+.red { background-color: red; }
+.em10 { font-size: 10em; }
+.em7_5 { font-size: 7.5em; }
+.em6 { font-size: 6em; }
+.em4_5 { font-size: 4.5em; }
+.em4 { font-size: 4em; }
+.em3 { font-size: 3em; }
+.em2 { font-size: 2em; }
+.em1_5 { font-size: 1.5em; }
+.em1 { font-size: 1em; }
+</style>
+</head>
+<body>
+<h1>Medical Eye Test</h1>
+<p class="em10">A</p>
+<p class="em7_5">D F</p>
+<p class="em6">H Z P</p>
+<p class="em4_5">T X U S D</p>
+<p class="em4">Z A D N H</p>
+<center><div class="green"></div></center>
+<p class="em3">P N T U H X</p>
+<p class="em2">U A Z N F D T</p>
+<center><div class="red"></div></center>
+<p class="em1_5">C E T O P F</p>
+<p class="em1">T C P D O</p>
+</body>
+</html>`
       },
       {
         type: 'heading',
@@ -70,7 +94,7 @@ int main(void) {
       },
       {
         type: 'paragraph',
-        text: 'Pointers, dynamic memory allocation with malloc() and free(), and buffer overflows were my biggest adversaries. Watching a program compile cleanly only to crash two seconds later with "Segmentation fault (core dumped)" tested my patience every single week. Beyond syntax errors, imposter syndrome hit hard whenever classmates finished lab exercises in thirty minutes while I was still tracing off-by-one loop bounds on scratch paper.'
+        text: 'Getting layout precision and visual hierarchy right using only HTML and CSS was trickier than expected. Sizing text accurately across scaled levels (classes), keeping line spacing tight without overlapping rows, and aligning colored blocks (elements) cleanly tested my attention to detail. It was also easy to feel behind when classmates finished exercises quickly while I was still adjusting margins, spacing, and structure from scratch.'
       },
       {
         type: 'heading',
@@ -79,26 +103,27 @@ int main(void) {
       },
       {
         type: 'paragraph',
-        text: 'Freshman year taught me that programming is 20% typing and 80% structured problem-solving before touching the keyboard. Drawing memory boxes and arrows on paper turned abstract pointer arithmetic into something concrete.'
+        text: 'Early CS labs taught me that writing clean markup and styles is less about rushing to type and more about planning layout structure and visual hierarchy first. Sketching how elements stack and scale on paper made CSS units and box behavior much easier to reason through.'
       },
       {
         type: 'callout',
         title: '1st Year Takeaway',
-        text: 'Never guess why code is broken€”trace variable states step by step, read compiler warnings carefully, and embrace the struggle of learning fundamentals from first principles.'
+        text: 'Dont guess why a layout looks off—inspect element styles step by step, check syntax and browser behavior carefully, and trust the process of building strong fundamentals from first principles.'
       }
-    ]
+      ]
   },
   {
     id: 'year-2-dsa-oop',
     category: '2nd Year',
     orderLabel: '02 / 08',
     semester: '2nd Year • 1st & 2nd Sem',
-    date: 'May 24, 2024',
+    date: 'September 2024 - August 2025',
     readTime: '6 min read',
-    title: 'Big-O, Linked Lists, and Late-Night Debugging',
+    title: 'Photoshop Edits and Visual Design: My 2nd Year in CS',
     subtitle:
-      'Transitioning from procedural C scripts to Object-Oriented Java, analyzing asymptotic time complexity, and designing normalized relational databases.',
-    tags: ['2nd-year', 'dsa', 'java-oop', 'mysql'],
+      'Practicing photo editing, basic visual adjustments, and putting together simple image layouts.',
+    tags: ['2nd-year', 'visual-design'],
+    images: ["/images/Photoshop.jpg"],
     featured: false,
     content: [
       {
@@ -107,37 +132,23 @@ int main(void) {
         text: 'Subjects Covered'
       },
       {
-        type: 'paragraph',
-        text: 'Sophomore year marked the leap from writing code that merely works to writing code that is modular, reusable, and computationally efficient. Our core subjects included Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP) in Java, Database Management Systems (DBMS / SQL), and Digital Logic Design.'
-      },
+  type: 'image',
+  src: '/images/Photoshop.jpg',
+  alt: 'Last Day',
+  caption: 'My Project'
+},
       {
         type: 'paragraph',
-        text: 'In DSA, we implemented Singly and Doubly Linked Lists, Stacks, Queues, Binary Search Trees, Hash Tables, and Graph traversals (BFS/DFS) from scratch. Digital Logic Design grounded us in Boolean algebra, Karnaugh maps, multiplexers, and sequential flip-flop circuits.'
+        text: 'Second year included practical work in Adobe Photoshop focused on editing pictures—such as cropping, color and lighting adjustments, background cleanup, and preparing images cleanly.'
       },
       {
         type: 'heading',
-        id: 'flagship-project',
-        text: 'Sophomore Project: Campus Library & Inventory Management System'
+        id: 'Project',
+        text: 'Project: Photo Editing & Touch-Up Set'
       },
       {
         type: 'paragraph',
-        text: 'Combining OOP principles with relational database design, I developed a desktop Campus Library & Equipment Inventory Management System using Java Swing for the interface and MySQL via JDBC for persistence. It supported barcode-style ISBN lookup, automated overdue penalty calculations, and role-based librarian logins.'
-      },
-      {
-        type: 'code',
-        language: 'java',
-        code: `// Replacing an O(n^2) nested scan with O(1) HashMap lookup for book ISBN indexing
-public class CatalogIndex {
-    private final Map<String, BookItem> isbnMap = new HashMap<>();
-
-    public void registerBook(BookItem book) {
-        isbnMap.put(book.getIsbn(), book);
-    }
-
-    public Optional<BookItem> findByIsbn(String isbn) {
-        return Optional.ofNullable(isbnMap.get(isbn));
-    }
-}`
+        text: 'For our visual lab activity, we edited a set of pictures in Photoshop to improve clarity, balance colors and lighting, and keep the results clean and consistent.'
       },
       {
         type: 'heading',
@@ -146,7 +157,7 @@ public class CatalogIndex {
       },
       {
         type: 'paragraph',
-        text: 'Asymptotic Big-O analysis and recursion required rewiring my intuition€”especially visualizing call-stack frames during tree traversals and backtracking problems. On the database side, normalizing messy real-world borrowing logs up to Third Normal Form (3NF) without creating awkward join bottlenecks took multiple schema redesigns.'
+        text: 'Getting edits to look natural instead of over-processed took patience, especially when balancing lighting, colors, and fine edges without leaving rough spots.'
       },
       {
         type: 'heading',
@@ -155,12 +166,7 @@ public class CatalogIndex {
       },
       {
         type: 'paragraph',
-        text: 'Choosing the right data structure solves half the problem before a single loop is written. Similarly, a clean, normalized relational schema prevents countless data-integrity bugs at the application layer.'
-      },
-      {
-        type: 'callout',
-        title: '2nd Year Takeaway',
-        text: 'Encapsulation and clean interfaces save future-you from rewriting entire modules when requirements inevitably change mid-semester.'
+        text: 'Good photo editing is all about subtle adjustments and paying attention to small details so the final image looks clean and intentional.'
       }
     ]
   },
@@ -169,96 +175,92 @@ public class CatalogIndex {
     category: '3rd Year',
     orderLabel: '03 / 08',
     semester: '3rd Year • 1st & 2nd Sem',
-    date: 'May 29, 2025',
-    readTime: '7 min read',
-    title: 'From Localhost to Full-Stack: Building Systems That Scale',
-    subtitle:
-      'Working inside a 4-person Scrum team, surviving Git merge conflicts, understanding OS concurrency, and shipping our first web platform.',
-    tags: ['3rd-year', 'full-stack', 'react-node', 'postgresql', 'scrum'],
+    date: 'September 2025 - August 2026',
+    readTime: '4 min read',
+    title: '3rd Year: Practical Systems and Team Work',
+    subtitle: 'Working through Subjects, building a practical project, and learning from real bottlenecks.',
+    tags: ['3rd-year', 'comscie', 'project', 'teamwork'],
     featured: false,
     content: [
-      {
-        type: 'heading',
-        id: 'subjects-covered',
-        text: 'Subjects Covered'
-      },
-      {
-        type: 'paragraph',
-        text: 'Junior year felt like the bridge between academic computer science and modern software industry workflows. Our coursework spanned Software Engineering, Operating Systems (process scheduling, deadlocks, semaphores, virtual memory), Web & Mobile Development, Automata & Formal Languages, and Artificial Intelligence.'
-      },
-      {
-        type: 'paragraph',
-        text: 'Studying Finite Automata, Regular Expressions, and Context-Free Grammars gave me a new appreciation for how compilers and parsers work under the hood, while Operating Systems explained why race conditions happen when threads share mutable state.'
-      },
-      {
-        type: 'heading',
-        id: 'flagship-project',
-        text: 'Junior Project: Barangay Health & Appointment Portal'
-      },
-      {
-        type: 'paragraph',
-        text: 'For Software Engineering, our 4-person Scrum team partnered with a local community health center to design a Barangay Health & Appointment Portal built with React, Node.js/Express, and PostgreSQL. Residents could book vaccination and checkup slots online, while health workers managed queue triage and medicine inventory.'
-      },
-      {
-        type: 'code',
-        language: 'javascript',
-        code: `// Express REST endpoint preventing double-booked clinic slots via transaction
-app.post('/api/appointments', authenticateResident, async (req, res) => {
-  const { slotDate, timeBlock, serviceType } = req.body;
-  try {
-    const existing = await pool.query(
-      'SELECT id FROM appointments WHERE slot_date = $1 AND time_block = $2 AND status = $3',
-      [slotDate, timeBlock, 'CONFIRMED']
-    );
-    if (existing.rows.length >= 5) {
-      return res.status(409).json({ error: 'Selected clinic time block is already full.' });
+    {
+      type: 'heading',
+      id: 'subjects-covered',
+      text: 'Subjects Covered'
+    },
+    {
+      type: 'paragraph',
+      text: 'In third year, we focused on more practical Computer Science topics and applying what we learned to real tasks and projects.'
+    },
+    {
+      type: 'heading',
+      id: 'year-3-project',
+      text: '3rd Year Project'
+    },
+    {
+      type: 'paragraph',
+      text: 'In our 3rd year project, our team built a relational database for a fast-food chain modeled after Jollibee. We created interconnected tables for menu items, orders, customers, employees, and inventory, then exported the entire database structure and queries into a .sql file. I handled database normalization, table creation (CREATE TABLE), and writing SQL queries to simulate daily store transactions.'
+    },
+    {
+      type: 'code',
+      language: 'sql',
+      code: `CREATE DATABASE yellow_cab;
+
+CREATE TYPE MENU_CATEGORY AS ENUM (
+  'Pizza',
+  'NY-Style Original Crust Pizzas',
+  'NY-Style Thin Crust Pizzas',
+  'Dear Darla Pizzas',
+  'Chicken',
+  'Pasta',
+  'Group Bundles',
+  'Party Trays',
+  'Solos',
+  'Dessert and Beverages',
+  'Ready to Cook'
+);
+
+CREATE TABLE menus (
+  menu_id SERIAL PRIMARY KEY,
+  menu_name VARCHAR(255) NOT NULL,
+  menu_description TEXT,
+  menu_category MENU_CATEGORY DEFAULT 'Pizza',
+  menu_price NUMERIC NOT NULL
+);
+
+-- ...rest of your yellow_cab.sql script`,
+},
+    {
+      type: 'heading',
+      id: 'challenges-faced',
+      text: 'Challenges Faced'
+    },
+    {
+      type: 'paragraph',
+      text: 'Structuring table relationships for a fast-food operation—such as connecting orders, menu items, and inventory without duplicate data or broken foreign keys—was one of our main hurdles. We also had to prevent missing values, invalid entries, and accidental deletions by setting up proper data types and constraints, while debugging multi-table queries and making sure the exported .sql file ran cleanly from scratch.'
+    },
+    {
+      type: 'heading',
+      id: 'lessons-learned',
+      text: 'Lessons Learned'
+    },
+    {
+      type: 'paragraph',
+      text: 'Planning the database schema upfront saved us from major rewrites once we started adding test data and running queries. Enforcing primary keys, foreign keys, and constraints proved essential for keeping order and inventory records reliable, and testing the .sql file on a fresh database ensured it imported smoothly without execution errors.'
     }
-    const created = await pool.query(
-      'INSERT INTO appointments (resident_id, slot_date, time_block, service_type) VALUES ($1, $2, $3, $4) RETURNING *',
-      [req.user.id, slotDate, timeBlock, serviceType]
-    );
-    res.status(201).json(created.rows[0]);
-  } catch (err) {
-    res.status(500).json({ error: 'Internal server error while booking slot.' });
-  }
-});`
-      },
-      {
-        type: 'heading',
-        id: 'challenges-faced',
-        text: 'Challenges Faced'
-      },
-      {
-        type: 'paragraph',
-        text: 'Collaborating in a 4-developer Git repository was a baptism by fire. During our second sprint, overlapping edits on shared React components and API routes triggered massive merge conflicts at 2:00 AM. Managing asynchronous REST states, JWT token refreshes, and consistent form validation across frontend and backend also tested our coordination.'
-      },
-      {
-        type: 'heading',
-        id: 'lessons-learned',
-        text: 'Lessons Learned'
-      },
-      {
-        type: 'paragraph',
-        text: 'Great code fails without team discipline. Adopting feature branches, Pull Request reviews, clear API contracts, and short daily standups turned chaotic late-night merges into predictable sprint deliveries.'
-      },
-      {
-        type: 'callout',
-        title: '3rd Year Takeaway',
-        text: 'Software engineering is a team sport€”clean Git hygiene, API documentation, and clear communication matter just as much as technical skill.'
-      }
-    ]
+  ]
   },
   {
     id: 'year-4-thesis-production',
     category: '4th Year',
     orderLabel: '04 / 08',
     semester: '4th Year • 1st Sem',
-    date: 'Jan 20, 2026',
+    date: 'September 2026 - August 2027',
     readTime: '7 min read',
-    title: 'Thesis Defense, Late Nights, and Shipping Production Code',
+    title: 'Thesis, Deadlines & Defence: My Final Year as a CS Student',
     subtitle:
-      'Integrating IoT ultrasonic water-level telemetry with a Python/FastAPI predictive model and React dashboard€”and defending our work before the thesis panel.',
-    tags: ['4th-year', 'thesis', 'fastapi', 'iot', 'devops'],
+      'Late nights, research, and finally defending my undergraduate thesis',
+    tags: ['4th-year', 'thesis', 'iot', 'devops'],
+     images: ["/images/Prototype.jpeg"],
     featured: true,
     content: [
       {
@@ -266,44 +268,29 @@ app.post('/api/appointments', authenticateResident, async (req, res) => {
         id: 'subjects-covered',
         text: 'Subjects Covered'
       },
+           {
+  type: 'image',
+  src: '/images/Prototype.jpeg',
+  alt: 'Last Day',
+  caption: 'Our Prototype Picture'
+},
       {
         type: 'paragraph',
-        text: 'First semester of Senior Year revolved around CS Thesis 1 & 2, alongside Information Assurance & Security, Cloud Computing & DevOps, and Networks & Communications. Everything we had studied over three years converged into building, evaluating, and defending an original undergraduate research system.'
+        text: 'First semester of Senior Year revolved around CS Thesis 1 (IoT), alongside HCI 102: Human-Computer Interaction, SP 101: Social Issues and Professional Practice, SE: Software Engineering, and our 500-Hour Industry OJT Internship. Everything we had studied over three years converged into building, evaluating, and defending an original undergraduate research system, culminating in our thesis project: DEVELOPMENT OF AN AI-BASED PROTOTYPE FOR HERITAGE ARTIFACT DAMAGE PROGRESSION MONITORING USING COMPUTER VISION & RF TECHNOLOGY, alongside completing our 500-hour industry internship.'
       },
       {
         type: 'paragraph',
-        text: 'Information Assurance pushed us to audit OWASP Top 10 vulnerabilities, encrypt sensitive payloads, and enforce strict role-based access control, while Cloud & DevOps taught us containerization with Docker and automated CI pipelines.'
+        text: 'Human-Computer Interaction and Software Engineering guided us in designing intuitive interfaces and structured, maintainable architectures, while Social Issues and Professional Practice grounded our technical decisions in ethical and professional standards. Together with hands-on industry immersion during our OJT, these courses provided the foundation needed to integrate computer vision, RF technology, and IoT into a cohesive heritage preservation system.'
       },
       {
         type: 'heading',
         id: 'flagship-project',
-        text: 'Undergraduate Thesis: Predictive Flood Risk & Drainage Monitoring Dashboard'
+        text: 'Undergraduate Thesis: DEVELOPMENT OF AN AI-BASED PROTOTYPE FOR HERITAGE ARTIFACT DAMAGE PROGRESSION MONITORING USING COMPUTER VISION & RF TECHNOLOGY'
       },
       {
         type: 'paragraph',
-        text: 'Living in Cavite where sudden monsoon downpours quickly overwhelm street drainage, our group built an IoT-assisted Predictive Flood Risk & Drainage Monitoring Dashboard. ESP32 microcontrollers equipped with ultrasonic water-level and rain-gauge sensors streamed real-time telemetry to a Python/FastAPI backend running a time-series regression model, visualized on a live React map interface.'
-      },
-      {
-        type: 'code',
-        language: 'python',
-        code: `# FastAPI telemetry ingestion & short-horizon flood risk classification
-from fastapi import FastAPI
-from pydantic import BaseModel
-
-app = FastAPI()
-
-class SensorReading(BaseModel):
-    node_id: str
-    water_level_cm: float
-    rainfall_mm_hr: float
-    rate_of_rise_cm_min: float
-
-@app.post("/api/v1/telemetry")
-def evaluate_flood_risk(reading: SensorReading):
-    risk_score = (reading.water_level_cm * 0.55) + (reading.rate_of_rise_cm_min * 12.0)
-    alert_level = "CRITICAL" if risk_score >= 85 else "ADVISORY" if risk_score >= 55 else "NORMAL"
-    return {"node": reading.node_id, "risk_score": round(risk_score, 2), "status": alert_level}`
-      },
+        text: 'Because heritage artifacts are vulnerable to gradual deterioration from aging, environmental conditions, and physical handling that traditional inspection methods often miss, our group developed RAVEN (Radio Frequency & A.I. Vision Evaluation Node). Combining artificial intelligence, computer vision, and radio frequency technology, this non-invasive monitoring prototype tracks structural and surface changes early to support proactive artifact preservation'
+      },    
       {
         type: 'heading',
         id: 'challenges-faced',
@@ -311,7 +298,7 @@ def evaluate_flood_risk(reading: SensorReading):
       },
       {
         type: 'paragraph',
-        text: 'Hardware-software integration introduced messy real-world variables that simulators never warn you about: noisy ultrasonic sensor spikes during heavy rain, intermittent Wi-Fi packet drops, and calibrating threshold accuracy without false alarms. During our oral defense, the panel challenged our model’s edge-case behavior and asked for stricter statistical validation.'
+        text: 'We faced several challenges during the thesis, including integrating computer vision with RF technology, ensuring real-time data processing, and maintaining system reliability under varying environmental conditions. Debugging sensor data inconsistencies and optimizing AI model performance for accurate damage detection required iterative testing and collaboration across disciplines.'
       },
       {
         type: 'heading',
@@ -320,12 +307,12 @@ def evaluate_flood_risk(reading: SensorReading):
       },
       {
         type: 'paragraph',
-        text: 'Implementing median filtering on incoming sensor packets and adding offline buffer queues on the microcontroller dramatically stabilized our data pipeline. Facing tough panel questions taught me how to defend architectural trade-offs with empirical metrics rather than guesswork.'
+        text: 'The thesis experience reinforced the importance of interdisciplinary collaboration, rigorous testing, and ethical considerations in technology development. It also highlighted the value of clear documentation and effective communication when presenting complex technical solutions to both technical and non-technical audiences.'
       },
       {
         type: 'callout',
         title: '4th Year Takeaway',
-        text: 'Real-world systems must be resilient to bad inputs, network dropouts, and edge cases€”testing under imperfect conditions separates demos from dependable engineering.'
+        text: 'Successfully defending an undergraduate thesis requires not only technical proficiency but also the ability to articulate the significance and impact of your work. The experience of integrating AI, computer vision, and RF technology into a cohesive system has prepared me for future challenges in the field of computer science.'
       }
     ]
   },
@@ -333,66 +320,53 @@ def evaluate_flood_risk(reading: SensorReading):
     id: 'ojt-1-onboarding-first-pr',
     category: 'OJT',
     orderLabel: '05 / 08',
-    semester: 'OJT Log #1 • Weeks 1–3 (120 / 486 hrs)',
-    date: 'Feb 24, 2026',
+    semester: 'OJT Log #1 • Week 1-5 (187 / 500 hrs)',
+    date: 'August 04, 2026 - Sep 05, 2026',
     readTime: '6 min read',
-    title: 'OJT Week 1–3: Onboarding, Legacy Codebases, and My First Merged PR',
+    title: 'OJT Begins: New Environment, New Lessons',
     subtitle:
-      'Stepping into my 486-hour internship as a Junior Full-Stack Developer Intern, spinning up Docker containers, and navigating a 100,000+ line TypeScript/Next.js repository.',
-    tags: ['ojt', 'nextjs', 'typescript', 'docker', 'first-pr'],
+      'Onboarding, learning the workflow, and submitting my first pull request.',
+    tags: ['ojt', 'nextjs', 'typescript', 'docker'],
+    images: ["/images/ojt-desk.jpg"],
     featured: false,
     content: [
       {
+  type: 'heading',
+  id: 'New Environment',
+  text: 'First Week Experience'
+},
+{
+  type: 'image',
+  src: '/images/ojt-desk.jpg',
+  alt: 'My OJT desk and monitor setup during my first week',
+  caption: 'Week 1 desk setup and workplace familiarization during my 500-hour OJT.'
+},
+      {
+        type: 'paragraph',
+        text: 'During the first week of my 500-hour industry OJT internship, my focus centered on **IT Orientation and Workplace Familiarization**, bridging the gap between academic Computer Science theory and day-to-day enterprise operations. The onboarding process began with an overview of company policies, workplace safety, organizational structure, and core IT protocols—including data privacy guidelines, network security standards, and internal ticketing workflows. I spent the week getting acquainted with the team, touring the facilities, and setting up my local development environment with the required company credentials, version control access, and communication tools. Observing how different departments rely on IT infrastructure for daily operations helped me understand where technical support and software systems fit into the broader business workflow, laying a solid foundation for the hands-on tasks ahead.'
+      },
+      {
         type: 'heading',
-        id: 'onboarding-environment',
-        text: 'Onboarding & Environment Setup'
+        id: 'Week 2 to Week 5',
+        text: 'Week 2 to 5: Tackling Real Tasks'
       },
       {
         type: 'paragraph',
-        text: 'Walking into my first week as a Junior Full-Stack Developer Intern for our required 486-hour On-the-Job Training (OJT) was both thrilling and intimidating. Instead of starting from an empty folder like in school projects, my tech lead granted me access to an enterprise Next.js, TypeScript, and Node.js monorepo powering an internal logistics and operations suite.'
-      },
-      {
-        type: 'paragraph',
-        text: 'My first three days were spent configuring SSH keys, setting up environment secrets, running multi-container Docker Compose services locally, and tracing how authentication middleware, Prisma ORM schemas, and shared UI packages interacted.'
-      },
-      {
-        type: 'heading',
-        id: 'first-ticket-bugfix',
-        text: 'First Ticket: Fixing a Pagination & Filter State Bug'
-      },
-      {
-        type: 'paragraph',
-        text: 'In Week 2, I was assigned a low-risk starter bug on Jira: whenever operations staff filtered shipment logs by date range on page 3, the UI kept page=3 in the URL query string, returning an empty table even when matching records existed on page 1. Tracing the custom React hook and backend query builder showed exactly where the page offset needed to reset.'
-      },
-      {
-        type: 'code',
-        language: 'typescript',
-        code: `// Resetting pagination offset whenever active filter criteria change
-export function useShipmentFilters(initialStatus: ShipmentStatus = 'ALL') {
-  const [status, setStatus] = useState<ShipmentStatus>(initialStatus);
-  const [page, setPage] = useState<number>(1);
-
-  const updateStatusFilter = useCallback((nextStatus: ShipmentStatus) => {
-    setStatus(nextStatus);
-    setPage(1); // Prevent stale out-of-bounds page index on filtered queries
-  }, []);
-
-  return { status, page, setPage, updateStatusFilter };
-}`
+        text: 'In Week 2 to Week 5, From there, I transitioned into Database Management and Data Handling, organizing, validating, and updating live production records while practicing strict access controls, routine backups, and data sanitization to maintain system integrity. Alongside data tasks, my immersion in Technical Support and Troubleshooting gave me hands-on experience diagnosing hardware, software, and network issues across departments, isolating root causes under time constraints, and documenting clear solutions for end users.'
       },
       {
         type: 'heading',
         id: 'challenges-and-takeaways',
-        text: 'Challenges & First Merged PR'
+        text: 'Challenges'
       },
       {
         type: 'paragraph',
-        text: 'The biggest hurdle during Weeks 1–3 was overcoming the hesitation to ask questions when stuck in unfamiliar legacy modules. My mentor shared a golden rule: spend 30 focused minutes debugging and reading logs first; if still blocked, bring what you tried and ask clearly. Seeing my first Pull Request pass CI checks, receive approval from a senior engineer, and merge into develop was an unforgettable milestone.'
+        text: 'Transitioning from academic coursework to a live corporate environment during my 500-hour industry OJT internship brought several practical challenges, beginning with the initial learning curve of adapting to established enterprise databases, internal ticketing workflows, and proprietary company tools. Handling live production records also meant facing strict data validation and integrity pressure, where ensuring zero errors during encoding, deduplication, and updating was essential to prevent minor formatting inconsistencies from disrupting downstream reports. Simultaneously, troubleshooting hardware, software, and network issues under real-time operational demands tested my ability to isolate root causes quickly to minimize staff downtime across departments. Beyond the technical hurdles, translating complex system errors into clear, jargon-free guidance for non-technical employees—all while balancing OJT deliverables alongside senior thesis milestones—demanded patience, structured documentation, and disciplined time management.'
       },
       {
         type: 'callout',
         title: 'OJT Log #1 Takeaway',
-        text: 'In production engineering, reading existing code accurately is a superpower. Take notes on folder conventions, git history, and test patterns before writing a single line.'
+        text: 'The first weeks of my OJT internship taught me that technical proficiency alone is insufficient; effective communication, meticulous attention to detail, and adaptability to dynamic workflows are equally critical for success in a professional environment.'
       }
     ]
   },
@@ -400,133 +374,105 @@ export function useShipmentFilters(initialStatus: ShipmentStatus = 'ALL') {
     id: 'ojt-2-production-apis-sprints',
     category: 'OJT',
     orderLabel: '06 / 08',
-    semester: 'OJT Log #2 • Weeks 4–8 (310 / 486 hrs)',
-    date: 'Apr 03, 2026',
+    semester: 'OJT Log #2 • Weeks 6 to 9 (337/ 486 hrs)',
+    date: 'Sep 07, 2026 - Oct 09, 2026',
     readTime: '6 min read',
-    title: 'OJT Mid-Point: Debugging Production APIs & Sprint Ceremonies',
+    title: 'OJT Mid-Point',
     subtitle:
-      'Participating in daily standups, optimizing slow PostgreSQL endpoints, writing automated Jest integration tests, and growing through candid code reviews.',
-    tags: ['ojt', 'postgresql', 'testing', 'agile-sprints', 'code-review'],
+      'System Analysis and Documentation, Web/Application Development Tasks',
+    tags: ['ojt', 'api-development', 'nextjs', 'postgresql'],
+    images: ["/images/2nd Pic.jpg"],
     featured: false,
     content: [
       {
         type: 'heading',
-        id: 'sprint-rhythm',
-        text: 'Finding My Rhythm in Agile Sprints'
+        id: 'mid-point-tasks',
+        text: 'Mid-Point Tasks & Responsibilities'
       },
       {
+      type: 'image',
+      src: '/images/2nd Pic.jpg',
+      alt: 'My OJT desk and monitor setup during my mid-point weeks',
+},
+      {
         type: 'paragraph',
-        text: 'By Week 5, daily 15-minute standups, sprint planning, backlog grooming, and bi-weekly retrospectives felt like second nature. I transitioned from tiny UI bug fixes to owning full-stack Jira tickets spanning API endpoints, database indexing, and frontend state synchronization.'
+        text: 'During my Systems Analysis and Documentation tasks, I worked on mapping existing business workflows, identifying operational bottlenecks, and translating stakeholder requirements into clear system specifications, process flows, and technical documentation. Writing structured requirements, data/process notes, and clear reference guides helped align daily operations with software logic while keeping changes traceable and easy for teammates to maintain. Transitioning into Web and Application Development tasks allowed me to turn those specifications into functional interfaces and application features, building responsive components, connecting front-end views with backend logic and data workflows, and refining layouts and interactions through iterative testing. Combining systems analysis with hands-on development made it easier to spot edge cases early, keep the codebase clean and modular, and deliver practical web features that fit real day-to-day needs.'
       },
       {
         type: 'heading',
-        id: 'optimizing-slow-queries',
-        text: 'Debugging an N+1 Query Bottleneck'
+        id: 'challenges-faced',
+        text: 'Challenges Faced'
       },
       {
         type: 'paragraph',
-        text: 'One of my most rewarding mid-point tasks involved investigating why an internal vendor summary endpoint took nearly 2.8 seconds to load. Running EXPLAIN ANALYZE on PostgreSQL revealed an N+1 query loop fetching summary counts per vendor alongside a missing composite index. Consolidating the query with a single grouped join and adding an index brought response latency down to 95 milliseconds.'
-      },
-      {
-        type: 'code',
-        language: 'sql',
-        code: `-- Adding a composite index to eliminate sequential scans on frequent status + date lookups
-CREATE INDEX CONCURRENTLY idx_dispatch_logs_status_created_at
-ON dispatch_logs (status, created_at DESC);
-
--- Single aggregated query replacing per-vendor loop queries
-SELECT v.id, v.vendor_name, COUNT(d.id) AS completed_dispatches
-FROM vendors v
-LEFT JOIN dispatch_logs d
-  ON d.vendor_id = v.id AND d.status = 'DELIVERED'
-GROUP BY v.id, v.vendor_name
-ORDER BY completed_dispatches DESC;`
+        text: 'Working on Systems Analysis and Documentation alongside Web and Application Development during my OJT introduced a distinct set of technical and collaborative challenges. Translating ambiguous stakeholder requests into concrete functional requirements and process flows often meant uncovering hidden edge cases or undocumented legacy rules that were not immediately obvious during initial discussions. Keeping technical documentation synchronized with rapidly evolving feature updates also required constant discipline so that system specs never fell behind actual implementation. On the development side, integrating new responsive UI components with existing backend endpoints, handling asynchronous data states cleanly, and debugging layout or cross-browser inconsistencies under tight sprint timelines tested my problem-solving skills—especially when balancing production code reviews and revisions alongside senior thesis milestones.'
       },
       {
         type: 'heading',
-        id: 'testing-and-reviews',
-        text: 'Code Reviews & Automated Testing'
+        id: 'Lessons-learned',
+        text: 'Lessons Learned'
       },
       {
         type: 'paragraph',
-        text: 'Working closely with QA engineers taught me to think adversarially about my own code€”testing empty payloads, timezone boundaries, and unauthorized role requests. Writing Jest unit and API integration tests became mandatory before marking any ticket "Ready for QA," and receiving detailed code review comments elevated my TypeScript type safety dramatically.'
+        text: 'Completing my 500-hour industry OJT internship alongside my final year of Computer Science taught me that technical execution is only half of building effective systems—clear communication, thorough documentation, and disciplined planning are equally critical. Working with live production databases, troubleshooting real-time operational issues, and translating stakeholder requirements into functional web features showed me how small details like data validation, clean architecture, and up-to-date system specs directly impact everyday business reliability.'
       },
       {
         type: 'callout',
         title: 'OJT Log #2 Takeaway',
-        text: 'Never take code review feedback personally€”every nitpick on naming, edge-case guards, or query performance is free mentorship from engineers with years of battle scars.'
+        text: 'The mid-point of my OJT internship reinforced that successful software development is not just about writing code—it is about understanding the business context, documenting processes clearly, and delivering features that genuinely solve user problems while maintaining system integrity'
       }
     ]
   },
   {
-    id: 'ojt-3-shipping-feature-486hrs',
+    id: 'ojt-3-500hrs',
     category: 'OJT',
     orderLabel: '07 / 08',
-    semester: 'OJT Log #3 • Weeks 9–12 (486 / 486 hrs)',
-    date: 'May 14, 2026',
+    semester: 'OJT Log #3 • Weeks 9 to13 (500 / 500 hrs)',
+    date: 'Nov 07, 2026',
     readTime: '7 min read',
-    title: 'OJT Final Stretch: Shipping an Internal Feature & Completing 486 Hours',
+    title: 'Completing the Journey: My Last Days of OJT',
     subtitle:
-      'Taking an automated CSV/PDF Audit Report Export feature from technical spec to staging deployment, writing runbooks, and presenting at our final sprint demo.',
-    tags: ['ojt', 'feature-launch', 'architecture', '486-hours'],
+      'Finishing my tasks, hitting 500 hours, and taking everything Ive learned with me.',
+    tags: ['ojt', 'feature-launch', '500-hours'],
+    images: ["/images/Last day.jpeg"],
     featured: true,
     content: [
       {
         type: 'heading',
-        id: 'end-to-end-feature',
-        text: 'Owning an End-to-End Internal Feature'
+        id: 'week-10-to-week-13-experience',
+        text: 'My Week 10 to Week 13 Experience'
       },
+       {
+      type: 'image',
+      src: '/images/Last day.jpeg',
+      alt: 'My OJT desk and monitor setup during my mid-point weeks',
+},
       {
         type: 'paragraph',
-        text: 'For the final stretch of my internship, my tech lead trusted me to build an Automated Audit Report Export module for the operations team. Previously, coordinators manually exported raw database dumps and stitched spreadsheets together every Friday. My feature allowed filtered multi-department reports to be generated asynchronously as clean CSV or formatted PDF summaries.'
-      },
-      {
-        type: 'code',
-        language: 'typescript',
-        code: `// Streaming paginated records into a CSV export buffer without exhausting Node heap memory
-export async function generateAuditCsvStream(
-  filters: AuditReportFilters,
-  onChunk: (csvRow: string) => void
-): Promise<number> {
-  onChunk('BatchID,Department,ProcessedBy,Status,CompletedAt\\n');
-  let cursor: string | undefined = undefined;
-  let totalExported = 0;
-
-  while (true) {
-    const batch = await auditRepository.fetchBatch({ ...filters, cursor, limit: 250 });
-    if (batch.items.length === 0) break;
-
-    for (const row of batch.items) {
-      onChunk(\`\${row.batchId},\${row.department},\${row.operator},\${row.status},\${row.completedAt}\\n\`);
-      totalExported++;
-    }
-    cursor = batch.nextCursor;
-  }
-  return totalExported;
-}`
+        text: 'During my IT Operations and Project Support tasks, I helped coordinate day-to-day technical workflows, track task progress and deliverables, maintain operational checklists, and support smooth coordination across team members and project timelines. Keeping status updates clear, organizing project requirements, and assisting with routine operational checks helped ensure tasks moved forward without bottlenecks or missed handoffs. Alongside operations, my Software Development Support responsibilities involved assisting with code maintenance, testing features and bug fixes, reviewing pull requests or component behavior, and preparing clean updates so releases stayed reliable and well-documented. Working across both areas gave me a broader perspective on how structured project tracking and dependable software support keep day-to-day engineering work running smoothly;'
       },
       {
         type: 'heading',
-        id: 'docs-and-sprint-demo',
-        text: 'Documentation, Staging QA & Sprint Demo'
+        id: 'Challenges-faced',
+        text: 'Challenges Faced'
       },
       {
         type: 'paragraph',
-        text: 'Before deploying to staging, I wrote concise technical documentation covering API payload schemas, rate limits, and troubleshooting steps so future developers could maintain the module effortlessly. Presenting the live working feature during our final Sprint Review€”and seeing the operations lead immediately confirm how much weekly manual work it saved€”was the proudest moment of my internship.'
+        text: 'Balancing IT Operations and Project Support alongside Software Development Support brought distinct operational and technical challenges, starting with the need to juggle overlapping task priorities, shifting timelines, and concurrent deliverables without letting routine handoffs slip through the cracks. Coordinating dependencies across team members meant dealing with incomplete status updates or sudden scope adjustments that required proactive follow-up to keep operational checklists accurate. On the software development side, diving into an existing codebase to reproduce subtle bugs, verify fixes across edge cases, and ensure new updates did not introduce regressions tested my attention to detail—especially under tight release schedules where maintaining clean, consistent documentation had to happen alongside rapid testing and troubleshooting.'
       },
       {
         type: 'heading',
-        id: 'completing-486-hours',
-        text: 'Signing Off on 486 Hours'
+        id: 'completing-500-hours',
+        text: 'Signing Off on 500 Hours'
       },
       {
         type: 'paragraph',
-        text: 'On my final day, after submitting my completion report, receiving my supervisor evaluation, and logging hour 486 of 486, I realized how much my mindset had evolved. I no longer felt like a student peeking into the industry€”I felt like a capable junior engineer ready to contribute from day one.'
+        text: 'Completing my 500-Hour Industry OJT Internship marks a major milestone in my Computer Science journey—the moment where classroom concepts, late-night debugging sessions, and theoretical frameworks officially met real-world industry execution. Over the course of those 500 hours, moving from initial workplace orientation and technical troubleshooting to live database handling, systems analysis, web development, and IT operations support gave me firsthand insight into how professional engineering teams collaborate, adapt, and ship reliable solutions under real operational timelines. Signing off on this internship leaves me not just with practical technical experience and stronger professional discipline, but with the confidence to carry these lessons forward into completing our RAVEN thesis and stepping into the tech industry after graduation.'
       },
       {
         type: 'callout',
         title: 'OJT Log #3 Takeaway',
-        text: 'A feature isn’t truly "done" when it works on localhost€”it’s done when it is tested, documented, deployed cleanly, and solving a real user’s problem.'
+        text: 'Completing my 500-hour OJT internship reinforced that success in professional software engineering is built on a foundation of technical skill, clear communication, disciplined workflow management, and the ability to adapt to evolving project needs—all of which are essential for delivering reliable, user-centered solutions in real-world contexts.'
       }
     ]
   },
@@ -535,40 +481,31 @@ export async function generateAuditCsvStream(
     category: 'Final Reflection',
     orderLabel: '08 / 08',
     semester: 'Capstone Reflection • BSCS Journey Complete',
-    date: 'May 30, 2026',
+    date: 'November 30, 2026',
     readTime: '7 min read',
-    title: '486 Hours & Four Years Later: What Computer Science Actually Taught Me',
+    title: '4 Years & 500 Hours Later: What Computer Science Truly Taught Me',
     subtitle:
-      'Synthesizing the journey from memorizing C syntax in freshman lab to shipping production software€”and what lies ahead as I step into a full-time engineering career.',
+      'Looking back the skills I gained, the challenges I overcome, and the person Ive become.',
     tags: ['final-reflection', 'career', 'bscs', 'software-engineering'],
     featured: true,
     content: [
       {
         type: 'heading',
-        id: 'from-syntax-to-systems',
-        text: 'From Memorizing Syntax to Engineering Maintainable Systems'
-      },
-      {
-        type: 'paragraph',
-        text: 'Looking back at my 1st-year self panicking over missing semicolons and segmentation faults, it is humbling to see how far four years of consistent effort can take you. Early on, I thought becoming a good programmer meant memorizing every library function and language trick. Four years of coursework, a hardware-software thesis, and 486 hours of OJT taught me the exact opposite: languages and frameworks change rapidly, while clarity of thought, fundamentals, and empathy for the end user endure.'
-      },
-      {
-        type: 'heading',
-        id: 'how-theory-unlocked-practice',
+        id: 'final-reflection',
         text: 'How CS Theory Quietly Powered My OJT'
       },
       {
         type: 'paragraph',
-        text: 'There were semesters when Discrete Math proofs, Automata diagrams, and Operating System scheduling algorithms felt distant from web development. Yet during my internship, every single one of those foundations surfaced when it mattered most: Big-O intuition helped me spot an N+1 SQL bottleneck, OS concurrency concepts helped me reason about async race conditions, and discrete boolean logic kept complex UI state machines clean and bug-free.'
+        text: 'There were semesters when Discrete Math proofs, Automata diagrams, and Operating System concepts felt miles away from real-world industry work. Yet once I stepped into my 500-hour OJT internship, those exact fundamentals quietly became my daily toolkit. When validating and deduplicating live production records, database normalization, relational schemas, and query optimization kept me from breaking downstream reports. During web and application development tasks, Software Engineering principles like modularity, separation of concerns, and clean system documentation turned messy stakeholder requests into maintainable features. Even courses like Human-Computer Interaction and Social Issues and Professional Practice shaped how I communicated—helping me translate complex troubleshooting steps into plain, jargon-free guidance for non-technical staff and treat data privacy and access controls with real accountability. What once felt like abstract classroom theory turned out to be the mental framework that helped me navigate unfamiliar enterprise tools and solve production problems with confidence.'
       },
       {
         type: 'heading',
-        id: 'core-pillars',
+        id: 'Three Core Takeaways I Carry Forward',
         text: 'Three Core Takeaways I Carry Forward'
       },
       {
         type: 'paragraph',
-        text: 'First, break intimidating problems into verifiable pieces: whether debugging an IoT sensor stream or a 100,000-line monorepo, isolating inputs and outputs always reveals the truth. Second, communicate proactively: clear pull request descriptions, honest standup updates, and thoughtful questions accelerate entire teams. Third, stay curious and humble: software engineering is a craft of lifelong learning.'
+        text: 'Looking back across four years of Computer Science, three core takeaways stand out that I will carry into every project ahead. First, clarity always beats cleverness—whether writing system specifications during my OJT or debugging across hardware and software on a Raspberry Pi, simple, readable architecture consistently outperforms overly complex code. Second, documentation is part of the product, not an afterthought; skipping process flows, condition logs, or changelogs only creates bottlenecks later, a lesson reinforced both by my OJT software support tasks and RAVENs automated reporting workflow. Finally, adaptability matters far more than knowing everything upfront—walking into unfamiliar enterprise tools or combining Computer Vision with Radio Frequency sensing proved that with a structured way to isolate root causes and a willingness to learn fast, no technical problem is out of reach.'
       },
       {
         type: 'heading',
@@ -577,12 +514,12 @@ export async function generateAuditCsvStream(
       },
       {
         type: 'paragraph',
-        text: 'With 8 semesters behind me, an undergraduate thesis defended, and 486 OJT hours completed, I am stepping into the industry excited to build reliable, user-centered software as a Junior Software Engineer. To any freshman currently staring at a compiler error at midnight: keep going€”every bug you trace today is quietly building the engineer you will become.'
+        text: 'As I close this chapter of my Computer Science journey, I feel prepared to step into the tech industry with a solid foundation of both theoretical knowledge and practical experience. The combination of rigorous coursework, hands-on projects, and a comprehensive OJT internship has equipped me with the skills, mindset, and confidence to tackle complex problems, collaborate effectively in diverse teams, and continue learning in an ever-evolving field. I am excited to apply these lessons to future challenges and contribute meaningfully to the world of technology.'
       },
       {
         type: 'callout',
         title: 'Final Reflection',
-        text: 'Computer Science didn’t just teach me how to write code for machines€”it taught me how to think clearly, collaborate with people, and turn ambiguous ideas into working reality.'
+        text: 'The journey through four years of Computer Science and a 500-hour OJT internship has been transformative, teaching me that success in technology is built on clarity, documentation, and adaptability. These lessons will guide me as I step into the next chapter of my career, ready to face new challenges and continue growing as a developer.'
       }
     ]
   }

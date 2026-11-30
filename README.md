@@ -1,6 +1,6 @@
-# Rafael.dev // BSCS Log
+# CS-Journey
 
-A production-ready Next.js App Router journal documenting an eight-part BS Computer Science journey and 486-hour OJT.
+A production-ready Next.js App Router journal documenting an eight-part BS Computer Science journey and 500-hour OJT.
 
 ## Features
 - Searchable and filterable eight-post journal feed
