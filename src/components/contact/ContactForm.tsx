@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 import type { ContactPayload, ContactFieldErrors } from "@/types/contact";
 
-const initial: ContactPayload = { name: "", email: "", subject: "Junior Software Engineer Opportunity", message: "" };
+const initial: ContactPayload = { name: "", email: "", subject: "Computer Science Opportunity", message: "" };
 
 export function ContactForm() {
   const [payload, setPayload] = useState(initial);
