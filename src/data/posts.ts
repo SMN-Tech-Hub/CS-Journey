@@ -12,6 +12,7 @@ export const posts: BlogPost[] = [
     subtitle:
       'Gerealizing past syntax errors, understanding the basics, and realizing what computer science really is.',
     tags: ['1st-year', 'cs-basics', 'html', 'css'],
+    images: ["/images/FIRST YEAR.png"],
     featured: false,
     content: [
       {
@@ -36,6 +37,12 @@ export const posts: BlogPost[] = [
         type: 'paragraph',
         text: 'For our final Project, I built a simple, clean digital medical eye chart using just pure HTML and CSS, focusing on typography, alignment, and scaling text sizes accurately.'
       },
+    {
+      type: 'image',
+      src: '/images/FIRST YEAR.png',
+      alt: 'Screenshot of my Medical Eye Chart project, showing the layout and typography of the chart.',
+      caption: 'Medical Eye Chart Project'
+   },
       {
         type: 'code',
         language: 'HTML',
@@ -180,6 +187,7 @@ Div {
     title: '3rd Year: Practical Systems and Team Work',
     subtitle: 'Working through Subjects, building a practical project, and learning from real bottlenecks.',
     tags: ['3rd-year', 'comscie', 'project', 'teamwork'],
+    images: ["/images/3rd year.png"],
     featured: false,
     content: [
     {
@@ -200,6 +208,12 @@ Div {
       type: 'paragraph',
       text: 'In our 3rd year project, our team built a relational database for a fast-food chain modeled after Jollibee. We created interconnected tables for menu items, orders, customers, employees, and inventory, then exported the entire database structure and queries into a .sql file. I handled database normalization, table creation (CREATE TABLE), and writing SQL queries to simulate daily store transactions.'
     },
+     {
+  type: 'image',
+  src: '/images/3rd year.png',
+  alt: 'Screenshot of our database project for a fast-food chain, showing interconnected tables and sample queries.',
+  caption: '3rd Year Project'
+},
     {
       type: 'code',
       language: 'sql',
@@ -487,8 +501,15 @@ CREATE TABLE menus (
     subtitle:
       'Looking back the skills I gained, the challenges I overcome, and the person Ive become.',
     tags: ['final-reflection', 'career', 'bscs', 'software-engineering'],
+    images: ["/images/Ojt Pic.jpg"],
     featured: true,
     content: [
+       {
+      type: 'image',
+      src: '/images/Ojt Pic.jpg',
+      alt: 'My final week',
+      caption: 'Group Picture with my groupmates and our OJT supervisor during our last week of the 500-hour internship.'
+   },
       {
         type: 'heading',
         id: 'final-reflection',
